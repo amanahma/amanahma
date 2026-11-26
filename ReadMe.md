@@ -1,5 +1,5 @@
 # 💫 About Me:
--I'm currently working on **QueryGuard**, a read-only text-to-SQL MCP server for PostgreSQL, and a session-based recommender on the OTTO e-commerce dataset<br> -I'm looking to collaborate on **LLM / RAG projects and Kaggle-style ML competitions**<br> -I'm looking for help with **AI/ML internship referrals and feedback on my project code**<br> -I'm currently learning **Advanced RAG, multi-agent systems (CrewAI) and ML system design**<br> -Ask me about **text-to-SQL evaluation, recommender systems, or building MCP servers**<br>
+-I'm currently working on **QueryGuard**, a read-only text-to-SQL MCP server for PostgreSQL, and a session-based recommender on the OTTO e-commerce dataset<br> -I'm looking for help with **AI/ML internship referrals and feedback on my project code**<br> -I'm currently learning **Advanced RAG, multi-agent systems (CrewAI) and ML system design**<br> -Ask me about **text-to-SQL evaluation, recommender systems, or building MCP servers**<br>
 
 
 ## 🌐 Socials:
